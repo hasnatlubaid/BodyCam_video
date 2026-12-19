@@ -19,9 +19,9 @@ A professionally edited **bodycam documentary-style YouTube video** created from
 ## 🎞️ Final Video
 
 **Watch the full edited video:**
-[Google Drive – View Video](https://drive.google.com/file/d/1pY2R1SP94kgv47md4ONj8Y4uHnwBoZMH/view?usp=sharing)
-
-https://drive.google.com/file/d/1SFbBx98SbMZ1GPJNBXrY3B7x-36v0QQM/view?usp=sharing
+[Google Drive – View Video]
+https://drive.google.com/file/d/12R3Dk-V9nnq6kk6sX2hVswMqW_DnCjHz/view?usp=sharing
+https://drive.google.com/file/d/1h9H6onRyJpVngpV_3GhpMD1WccrNAZEd/view?usp=sharing
 
 ## 🛠️ Project Goal
 
